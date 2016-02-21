@@ -44,3 +44,6 @@ Welcome to the Gazzerion wiki!
 低い　　　　     　　　　　　高い<br>
 　E<---------C---------->S<br>
 
+## Web
+[公式ホームページ](http://gazzer.us.to/)
+[公式BBS](http://gazzer.us.to/bbs/)
