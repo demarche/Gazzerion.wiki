@@ -45,5 +45,5 @@ Welcome to the Gazzerion wiki!
 　E<---------C---------->S<br>
 
 ## Web
-[公式ホームページ](http://gazzer.us.to/)
+[公式ホームページ](http://gazzer.us.to/)<br>
 [公式BBS](http://gazzer.us.to/bbs/)
